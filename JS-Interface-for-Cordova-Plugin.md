@@ -37,7 +37,7 @@
         }
     };
 
-In case of globalization, all messages for notification / notification ticker message should be sent via options.
+In case of globalization, **all messages** for notification / notification ticker message should be sent via options.
 
 For example when starting app, we want to do similar to this:
 
